@@ -1,96 +1,75 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { buildPrompt } from "@/lib/promptEngine";
 
 export default function Home() {
+  const [knowledge, setKnowledge] = useState<any>(null);
+  const [category, setCategory] = useState("茶器");
+  const [style, setStyle] = useState("东方美学");
+  const [scene, setScene] = useState("茶空间");
   const [prompt, setPrompt] = useState("");
 
-  function handleGenerate() {
-    setPrompt(
-      `高端商业摄影，一件产品置于东方美学场景中，柔和自然光，干净背景，浅景深，真实材质质感，克制构图，适合电商主图、小红书封面和品牌海报。画面安静、温润、有高级感。`
-    );
-  }
+  useEffect(() => {
+    fetch("/knowledge/photographyKnowledge.json")
+      .then((res) => res.json())
+      .then((data) => setKnowledge(data));
+  }, []);
 
-  function copyPrompt() {
-    navigator.clipboard.writeText(prompt);
-    alert("Prompt 已复制");
+  function generatePrompt() {
+    if (!knowledge) {
+      setPrompt("知识库还没加载完成");
+      return;
+    }
+
+    const result = buildPrompt(knowledge, category, style, scene);
+    setPrompt(result);
   }
 
   return (
-    <main className="min-h-screen bg-[#f7f3ea] text-[#1f1b16] px-6 py-12">
-      <section className="max-w-6xl mx-auto">
-        <p className="text-sm tracking-widest uppercase opacity-60">
-          AI-SHOOT.CN
-        </p>
+    <main style={{ padding: 40, maxWidth: 1000 }}>
+      <h1>AI-SHOOT 知识库 Prompt 引擎</h1>
 
-        <h1 className="mt-6 text-5xl font-bold leading-tight">
-          上传一张产品图，
-          <br />
-          生成商业摄影方案
-        </h1>
+      <p>
+        知识库状态：
+        {knowledge ? `已加载 ${Object.keys(knowledge.sheets).length} 个知识表` : "加载中..."}
+      </p>
 
-        <p className="mt-6 text-lg opacity-70 max-w-2xl">
-          为茶器、咖啡、文创、食品、家居品牌生成高质感商业摄影 Prompt。
-        </p>
+      <select value={category} onChange={(e) => setCategory(e.target.value)}>
+        <option>茶器</option>
+        <option>杯饮器具</option>
+        <option>咖啡</option>
+        <option>食品</option>
+        <option>文创</option>
+      </select>
 
-        <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <div className="rounded-3xl bg-white p-8 shadow-sm border">
-            <label className="block text-sm mb-3">上传产品图</label>
-            <input type="file" className="block w-full rounded-xl border p-4 bg-[#fafafa]" />
+      <br /><br />
 
-            <label className="block text-sm mt-6 mb-3">上传参考图</label>
-            <input type="file" className="block w-full rounded-xl border p-4 bg-[#fafafa]" />
+      <select value={style} onChange={(e) => setStyle(e.target.value)}>
+        <option>东方美学</option>
+        <option>自然生活</option>
+        <option>极简高级</option>
+        <option>新中式</option>
+        <option>电商主图</option>
+      </select>
 
-            <label className="block text-sm mt-6 mb-3">产品品类</label>
-            <select className="block w-full rounded-xl border p-4 bg-[#fafafa]">
-              <option>茶器</option>
-              <option>咖啡</option>
-              <option>文创</option>
-              <option>食品</option>
-              <option>家居</option>
-            </select>
+      <br /><br />
 
-            <label className="block text-sm mt-6 mb-3">视觉风格</label>
-            <select className="block w-full rounded-xl border p-4 bg-[#fafafa]">
-              <option>东方美学</option>
-              <option>极简高级</option>
-              <option>自然生活</option>
-              <option>电商主图</option>
-              <option>小红书封面</option>
-            </select>
+      <select value={scene} onChange={(e) => setScene(e.target.value)}>
+        <option>茶空间</option>
+        <option>桌面静物</option>
+        <option>人物持器</option>
+        <option>窗边自然光</option>
+        <option>品牌海报</option>
+      </select>
 
-            <button
-              onClick={handleGenerate}
-              className="mt-8 rounded-full bg-black text-white px-8 py-4"
-            >
-              生成摄影 Prompt
-            </button>
-          </div>
+      <br /><br />
 
-          <div className="rounded-3xl bg-[#1f1b16] text-white p-8 shadow-sm">
-            <p className="text-sm opacity-60 mb-4">生成结果</p>
+      <button onClick={generatePrompt}>生成 Prompt</button>
 
-            {prompt ? (
-              <>
-                <div className="rounded-2xl bg-white/10 p-5 leading-8 text-sm">
-                  {prompt}
-                </div>
-
-                <button
-                  onClick={copyPrompt}
-                  className="mt-6 rounded-full bg-white text-black px-6 py-3"
-                >
-                  复制 Prompt
-                </button>
-              </>
-            ) : (
-              <p className="opacity-50">
-                上传图片并选择风格后，这里会生成商业摄影提示词。
-              </p>
-            )}
-          </div>
-        </div>
-      </section>
+      <pre style={{ marginTop: 30, whiteSpace: "pre-wrap" }}>
+        {prompt}
+      </pre>
     </main>
   );
 }
