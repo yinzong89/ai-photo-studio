@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "1782272621620-dhsal8",
+    "name": "0015",
+    "originalName": "0015.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621620-dhsal8.jpg",
+    "fileName": "scene-1782272621620-dhsal8.jpg",
+    "size": 148533,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.650Z"
+  },
+  {
+    "id": "1782272621650-b9ubrc",
+    "name": "0019",
+    "originalName": "0019.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621650-b9ubrc.jpg",
+    "fileName": "scene-1782272621650-b9ubrc.jpg",
+    "size": 146872,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.673Z"
+  },
+  {
+    "id": "1782272621673-wkn0v1",
+    "name": "0022",
+    "originalName": "0022.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621673-wkn0v1.jpg",
+    "fileName": "scene-1782272621673-wkn0v1.jpg",
+    "size": 114646,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.704Z"
+  },
+  {
+    "id": "1782272621704-5wufn8",
+    "name": "0024",
+    "originalName": "0024.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621704-5wufn8.jpg",
+    "fileName": "scene-1782272621704-5wufn8.jpg",
+    "size": 129336,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.721Z"
+  },
+  {
+    "id": "1782272621722-4013wb",
+    "name": "0026",
+    "originalName": "0026.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621722-4013wb.jpg",
+    "fileName": "scene-1782272621722-4013wb.jpg",
+    "size": 122368,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.747Z"
+  },
+  {
+    "id": "1782272621747-6c52au",
+    "name": "0038",
+    "originalName": "0038.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621747-6c52au.jpg",
+    "fileName": "scene-1782272621747-6c52au.jpg",
+    "size": 196016,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.786Z"
+  },
+  {
+    "id": "1782272621786-v37odc",
+    "name": "0039",
+    "originalName": "0039.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621786-v37odc.jpg",
+    "fileName": "scene-1782272621786-v37odc.jpg",
+    "size": 116306,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.805Z"
+  },
+  {
+    "id": "1782272621805-ydfadr",
+    "name": "0040",
+    "originalName": "0040.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621805-ydfadr.jpg",
+    "fileName": "scene-1782272621805-ydfadr.jpg",
+    "size": 74517,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.820Z"
+  },
+  {
+    "id": "1782272621820-od8j6o",
+    "name": "0044",
+    "originalName": "0044.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621820-od8j6o.jpg",
+    "fileName": "scene-1782272621820-od8j6o.jpg",
+    "size": 184623,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.867Z"
+  },
+  {
+    "id": "1782272621867-xzmsju",
+    "name": "0045",
+    "originalName": "0045.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621867-xzmsju.jpg",
+    "fileName": "scene-1782272621867-xzmsju.jpg",
+    "size": 225127,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.893Z"
+  },
+  {
+    "id": "1782272621893-kr4ogo",
+    "name": "0056",
+    "originalName": "0056.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621893-kr4ogo.jpg",
+    "fileName": "scene-1782272621893-kr4ogo.jpg",
+    "size": 131240,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.914Z"
+  },
+  {
+    "id": "1782272621914-yh7x1l",
+    "name": "0057",
+    "originalName": "0057.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621914-yh7x1l.jpg",
+    "fileName": "scene-1782272621914-yh7x1l.jpg",
+    "size": 183354,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.945Z"
+  },
+  {
+    "id": "1782272621945-7hjhv0",
+    "name": "0058",
+    "originalName": "0058.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621945-7hjhv0.jpg",
+    "fileName": "scene-1782272621945-7hjhv0.jpg",
+    "size": 196543,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.968Z"
+  },
+  {
+    "id": "1782272621968-1pzlyy",
+    "name": "0059",
+    "originalName": "0059.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621968-1pzlyy.jpg",
+    "fileName": "scene-1782272621968-1pzlyy.jpg",
+    "size": 114193,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:41.985Z"
+  },
+  {
+    "id": "1782272621985-aukjsr",
+    "name": "0060",
+    "originalName": "0060.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272621985-aukjsr.jpg",
+    "fileName": "scene-1782272621985-aukjsr.jpg",
+    "size": 128312,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.005Z"
+  },
+  {
+    "id": "1782272622005-hqfpvb",
+    "name": "B (52)",
+    "originalName": "B (52).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622005-hqfpvb.jpg",
+    "fileName": "scene-1782272622005-hqfpvb.jpg",
+    "size": 205540,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.046Z"
+  },
+  {
+    "id": "1782272622046-5corh2",
+    "name": "B (53)",
+    "originalName": "B (53).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622046-5corh2.jpg",
+    "fileName": "scene-1782272622046-5corh2.jpg",
+    "size": 144305,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.075Z"
+  },
+  {
+    "id": "1782272622075-ie4zmy",
+    "name": "B (54)",
+    "originalName": "B (54).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622075-ie4zmy.jpg",
+    "fileName": "scene-1782272622075-ie4zmy.jpg",
+    "size": 176591,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.095Z"
+  },
+  {
+    "id": "1782272622095-ro7r2k",
+    "name": "B (55)",
+    "originalName": "B (55).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622095-ro7r2k.jpg",
+    "fileName": "scene-1782272622095-ro7r2k.jpg",
+    "size": 138026,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.131Z"
+  },
+  {
+    "id": "1782272622131-vlmbmd",
+    "name": "B (66)",
+    "originalName": "B (66).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622131-vlmbmd.jpg",
+    "fileName": "scene-1782272622131-vlmbmd.jpg",
+    "size": 156526,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.158Z"
+  },
+  {
+    "id": "1782272622158-avseyz",
+    "name": "B (68)",
+    "originalName": "B (68).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622158-avseyz.jpg",
+    "fileName": "scene-1782272622158-avseyz.jpg",
+    "size": 169272,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.192Z"
+  },
+  {
+    "id": "1782272622192-kad3ub",
+    "name": "B (69)",
+    "originalName": "B (69).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622192-kad3ub.jpg",
+    "fileName": "scene-1782272622192-kad3ub.jpg",
+    "size": 139486,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.223Z"
+  },
+  {
+    "id": "1782272622223-i0usit",
+    "name": "B (75)",
+    "originalName": "B (75).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622223-i0usit.jpg",
+    "fileName": "scene-1782272622223-i0usit.jpg",
+    "size": 217408,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.249Z"
+  },
+  {
+    "id": "1782272622249-fxbpbk",
+    "name": "B (76)",
+    "originalName": "B (76).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622249-fxbpbk.jpg",
+    "fileName": "scene-1782272622249-fxbpbk.jpg",
+    "size": 432214,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.288Z"
+  },
+  {
+    "id": "1782272622288-ierk2n",
+    "name": "B (77)",
+    "originalName": "B (77).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622288-ierk2n.jpg",
+    "fileName": "scene-1782272622288-ierk2n.jpg",
+    "size": 225036,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.319Z"
+  },
+  {
+    "id": "1782272622319-eqb8hr",
+    "name": "B (78)",
+    "originalName": "B (78).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622319-eqb8hr.jpg",
+    "fileName": "scene-1782272622319-eqb8hr.jpg",
+    "size": 239590,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.348Z"
+  },
+  {
+    "id": "1782272622348-dyqye0",
+    "name": "B (79)",
+    "originalName": "B (79).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622348-dyqye0.jpg",
+    "fileName": "scene-1782272622348-dyqye0.jpg",
+    "size": 117508,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.383Z"
+  },
+  {
+    "id": "1782272622383-5p387n",
+    "name": "B (80)",
+    "originalName": "B (80).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622383-5p387n.jpg",
+    "fileName": "scene-1782272622383-5p387n.jpg",
+    "size": 87780,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.412Z"
+  },
+  {
+    "id": "1782272622412-gsexqk",
+    "name": "B (81)",
+    "originalName": "B (81).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622412-gsexqk.jpg",
+    "fileName": "scene-1782272622412-gsexqk.jpg",
+    "size": 142454,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.434Z"
+  },
+  {
+    "id": "1782272622434-okdnpl",
+    "name": "B (82)",
+    "originalName": "B (82).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622434-okdnpl.jpg",
+    "fileName": "scene-1782272622434-okdnpl.jpg",
+    "size": 142581,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.458Z"
+  },
+  {
+    "id": "1782272622459-gb80aj",
+    "name": "B (83)",
+    "originalName": "B (83).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622459-gb80aj.jpg",
+    "fileName": "scene-1782272622459-gb80aj.jpg",
+    "size": 118723,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.482Z"
+  },
+  {
+    "id": "1782272622482-stqxbi",
+    "name": "B (98)",
+    "originalName": "B (98).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622482-stqxbi.jpg",
+    "fileName": "scene-1782272622482-stqxbi.jpg",
+    "size": 171158,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.533Z"
+  },
+  {
+    "id": "1782272622533-5spjru",
+    "name": "B (99)",
+    "originalName": "B (99).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622533-5spjru.jpg",
+    "fileName": "scene-1782272622533-5spjru.jpg",
+    "size": 122416,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.558Z"
+  },
+  {
+    "id": "1782272622558-evzygt",
+    "name": "B (100)",
+    "originalName": "B (100).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622558-evzygt.jpg",
+    "fileName": "scene-1782272622558-evzygt.jpg",
+    "size": 102339,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.587Z"
+  },
+  {
+    "id": "1782272622587-sunxct",
+    "name": "B (106)",
+    "originalName": "B (106).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622587-sunxct.jpg",
+    "fileName": "scene-1782272622587-sunxct.jpg",
+    "size": 129327,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.612Z"
+  },
+  {
+    "id": "1782272622612-3rlf5g",
+    "name": "B (107)",
+    "originalName": "B (107).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622612-3rlf5g.jpg",
+    "fileName": "scene-1782272622612-3rlf5g.jpg",
+    "size": 202584,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.637Z"
+  },
+  {
+    "id": "1782272622637-sq3pzz",
+    "name": "B (108)",
+    "originalName": "B (108).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622637-sq3pzz.jpg",
+    "fileName": "scene-1782272622637-sq3pzz.jpg",
+    "size": 214848,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.663Z"
+  },
+  {
+    "id": "1782272622663-6kwxhy",
+    "name": "B (109)",
+    "originalName": "B (109).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622663-6kwxhy.jpg",
+    "fileName": "scene-1782272622663-6kwxhy.jpg",
+    "size": 294056,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.697Z"
+  },
+  {
+    "id": "1782272622697-wgc1sh",
+    "name": "B (111)",
+    "originalName": "B (111).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622697-wgc1sh.jpg",
+    "fileName": "scene-1782272622697-wgc1sh.jpg",
+    "size": 93771,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.720Z"
+  },
+  {
+    "id": "1782272622720-852960",
+    "name": "B (112)",
+    "originalName": "B (112).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622720-852960.jpg",
+    "fileName": "scene-1782272622720-852960.jpg",
+    "size": 195521,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.744Z"
+  },
+  {
+    "id": "1782272622744-bjdnhc",
+    "name": "B (113)",
+    "originalName": "B (113).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622744-bjdnhc.jpg",
+    "fileName": "scene-1782272622744-bjdnhc.jpg",
+    "size": 82191,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.770Z"
+  },
+  {
+    "id": "1782272622770-n38w7w",
+    "name": "B (114)",
+    "originalName": "B (114).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622770-n38w7w.jpg",
+    "fileName": "scene-1782272622770-n38w7w.jpg",
+    "size": 94403,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.795Z"
+  },
+  {
+    "id": "1782272622795-2lbmsh",
+    "name": "B (115)",
+    "originalName": "B (115).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622795-2lbmsh.jpg",
+    "fileName": "scene-1782272622795-2lbmsh.jpg",
+    "size": 88799,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.816Z"
+  },
+  {
+    "id": "1782272622816-nz5api",
+    "name": "B (144)",
+    "originalName": "B (144).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622816-nz5api.jpg",
+    "fileName": "scene-1782272622816-nz5api.jpg",
+    "size": 222170,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.845Z"
+  },
+  {
+    "id": "1782272622845-6enyhj",
+    "name": "B (145)",
+    "originalName": "B (145).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622845-6enyhj.jpg",
+    "fileName": "scene-1782272622845-6enyhj.jpg",
+    "size": 355291,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.882Z"
+  },
+  {
+    "id": "1782272622882-i1i606",
+    "name": "B (154)",
+    "originalName": "B (154).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622882-i1i606.jpg",
+    "fileName": "scene-1782272622882-i1i606.jpg",
+    "size": 187138,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.922Z"
+  },
+  {
+    "id": "1782272622922-hqn535",
+    "name": "B (167)",
+    "originalName": "B (167).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622922-hqn535.jpg",
+    "fileName": "scene-1782272622922-hqn535.jpg",
+    "size": 182575,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.956Z"
+  },
+  {
+    "id": "1782272622956-mf1s5v",
+    "name": "B (168)",
+    "originalName": "B (168).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622956-mf1s5v.jpg",
+    "fileName": "scene-1782272622956-mf1s5v.jpg",
+    "size": 144835,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:42.986Z"
+  },
+  {
+    "id": "1782272622986-cq76ic",
+    "name": "B (169)",
+    "originalName": "B (169).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272622986-cq76ic.jpg",
+    "fileName": "scene-1782272622986-cq76ic.jpg",
+    "size": 143471,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.014Z"
+  },
+  {
+    "id": "1782272623014-4eobwt",
+    "name": "B (170)",
+    "originalName": "B (170).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623014-4eobwt.jpg",
+    "fileName": "scene-1782272623014-4eobwt.jpg",
+    "size": 139909,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.042Z"
+  },
+  {
+    "id": "1782272623042-wwe4e7",
+    "name": "B (171)",
+    "originalName": "B (171).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623042-wwe4e7.jpg",
+    "fileName": "scene-1782272623042-wwe4e7.jpg",
+    "size": 142075,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.069Z"
+  },
+  {
+    "id": "1782272623069-lhulg0",
+    "name": "B (172)",
+    "originalName": "B (172).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623069-lhulg0.jpg",
+    "fileName": "scene-1782272623069-lhulg0.jpg",
+    "size": 138277,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.100Z"
+  },
+  {
+    "id": "1782272623100-8w93zf",
+    "name": "B (173)",
+    "originalName": "B (173).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623100-8w93zf.jpg",
+    "fileName": "scene-1782272623100-8w93zf.jpg",
+    "size": 225747,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.125Z"
+  },
+  {
+    "id": "1782272623125-3uq1bn",
+    "name": "B (183)",
+    "originalName": "B (183).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623125-3uq1bn.jpg",
+    "fileName": "scene-1782272623125-3uq1bn.jpg",
+    "size": 233255,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.158Z"
+  },
+  {
+    "id": "1782272623158-css8n2",
+    "name": "B (184)",
+    "originalName": "B (184).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623158-css8n2.jpg",
+    "fileName": "scene-1782272623158-css8n2.jpg",
+    "size": 229299,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.182Z"
+  },
+  {
+    "id": "1782272623182-1d1yd0",
+    "name": "B (185)",
+    "originalName": "B (185).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623182-1d1yd0.jpg",
+    "fileName": "scene-1782272623182-1d1yd0.jpg",
+    "size": 197484,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.207Z"
+  },
+  {
+    "id": "1782272623207-amxlri",
+    "name": "B (186)",
+    "originalName": "B (186).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623207-amxlri.jpg",
+    "fileName": "scene-1782272623207-amxlri.jpg",
+    "size": 270983,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.243Z"
+  },
+  {
+    "id": "1782272623243-vzb0mf",
+    "name": "B (187)",
+    "originalName": "B (187).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623243-vzb0mf.jpg",
+    "fileName": "scene-1782272623243-vzb0mf.jpg",
+    "size": 256505,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.272Z"
+  },
+  {
+    "id": "1782272623272-4l6xkm",
+    "name": "B (188)",
+    "originalName": "B (188).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623272-4l6xkm.jpg",
+    "fileName": "scene-1782272623272-4l6xkm.jpg",
+    "size": 209498,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.306Z"
+  },
+  {
+    "id": "1782272623306-jw0doa",
+    "name": "B (189)",
+    "originalName": "B (189).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623306-jw0doa.jpg",
+    "fileName": "scene-1782272623306-jw0doa.jpg",
+    "size": 193760,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.335Z"
+  },
+  {
+    "id": "1782272623335-uceba7",
+    "name": "B (190)",
+    "originalName": "B (190).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623335-uceba7.jpg",
+    "fileName": "scene-1782272623335-uceba7.jpg",
+    "size": 280477,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.369Z"
+  },
+  {
+    "id": "1782272623369-hxjynk",
+    "name": "B (191)",
+    "originalName": "B (191).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623369-hxjynk.jpg",
+    "fileName": "scene-1782272623369-hxjynk.jpg",
+    "size": 221245,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.413Z"
+  },
+  {
+    "id": "1782272623413-0bb6nz",
+    "name": "B (192)",
+    "originalName": "B (192).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623413-0bb6nz.jpg",
+    "fileName": "scene-1782272623413-0bb6nz.jpg",
+    "size": 173664,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.443Z"
+  },
+  {
+    "id": "1782272623443-qqxqwl",
+    "name": "B (193)",
+    "originalName": "B (193).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623443-qqxqwl.jpg",
+    "fileName": "scene-1782272623443-qqxqwl.jpg",
+    "size": 173568,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.470Z"
+  },
+  {
+    "id": "1782272623470-zkdm0k",
+    "name": "B (194)",
+    "originalName": "B (194).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623470-zkdm0k.jpg",
+    "fileName": "scene-1782272623470-zkdm0k.jpg",
+    "size": 156390,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.494Z"
+  },
+  {
+    "id": "1782272623494-86ht5y",
+    "name": "B (195)",
+    "originalName": "B (195).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623494-86ht5y.jpg",
+    "fileName": "scene-1782272623494-86ht5y.jpg",
+    "size": 192049,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.523Z"
+  },
+  {
+    "id": "1782272623523-9kcg8q",
+    "name": "B (196)",
+    "originalName": "B (196).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623523-9kcg8q.jpg",
+    "fileName": "scene-1782272623523-9kcg8q.jpg",
+    "size": 94983,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.542Z"
+  },
+  {
+    "id": "1782272623542-kwvj2z",
+    "name": "B (197)",
+    "originalName": "B (197).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623542-kwvj2z.jpg",
+    "fileName": "scene-1782272623542-kwvj2z.jpg",
+    "size": 196290,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.566Z"
+  },
+  {
+    "id": "1782272623566-1d7pb1",
+    "name": "B (198)",
+    "originalName": "B (198).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623566-1d7pb1.jpg",
+    "fileName": "scene-1782272623566-1d7pb1.jpg",
+    "size": 91844,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.589Z"
+  },
+  {
+    "id": "1782272623589-z3mnrf",
+    "name": "B (199)",
+    "originalName": "B (199).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623589-z3mnrf.jpg",
+    "fileName": "scene-1782272623589-z3mnrf.jpg",
+    "size": 69523,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.643Z"
+  },
+  {
+    "id": "1782272623643-8dtaj1",
+    "name": "B (200)",
+    "originalName": "B (200).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623643-8dtaj1.jpg",
+    "fileName": "scene-1782272623643-8dtaj1.jpg",
+    "size": 150929,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.708Z"
+  },
+  {
+    "id": "1782272623708-iy994m",
+    "name": "B (201)",
+    "originalName": "B (201).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623708-iy994m.jpg",
+    "fileName": "scene-1782272623708-iy994m.jpg",
+    "size": 128840,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.764Z"
+  },
+  {
+    "id": "1782272623764-ul3ml7",
+    "name": "B (202)",
+    "originalName": "B (202).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623764-ul3ml7.jpg",
+    "fileName": "scene-1782272623764-ul3ml7.jpg",
+    "size": 159949,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.804Z"
+  },
+  {
+    "id": "1782272623804-bca5er",
+    "name": "B (203)",
+    "originalName": "B (203).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623804-bca5er.jpg",
+    "fileName": "scene-1782272623804-bca5er.jpg",
+    "size": 151873,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.826Z"
+  },
+  {
+    "id": "1782272623826-m7r3fq",
+    "name": "B (204)",
+    "originalName": "B (204).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623826-m7r3fq.jpg",
+    "fileName": "scene-1782272623826-m7r3fq.jpg",
+    "size": 181320,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.863Z"
+  },
+  {
+    "id": "1782272623863-oezfb7",
+    "name": "B (205)",
+    "originalName": "B (205).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623863-oezfb7.jpg",
+    "fileName": "scene-1782272623863-oezfb7.jpg",
+    "size": 149453,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.890Z"
+  },
+  {
+    "id": "1782272623890-pump19",
+    "name": "B (206)",
+    "originalName": "B (206).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623890-pump19.jpg",
+    "fileName": "scene-1782272623890-pump19.jpg",
+    "size": 258578,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.921Z"
+  },
+  {
+    "id": "1782272623921-xdut6h",
+    "name": "B (207)",
+    "originalName": "B (207).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623921-xdut6h.jpg",
+    "fileName": "scene-1782272623921-xdut6h.jpg",
+    "size": 132130,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.958Z"
+  },
+  {
+    "id": "1782272623958-phsqyj",
+    "name": "B (208)",
+    "originalName": "B (208).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623958-phsqyj.jpg",
+    "fileName": "scene-1782272623958-phsqyj.jpg",
+    "size": 124355,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:43.983Z"
+  },
+  {
+    "id": "1782272623983-vizhl1",
+    "name": "B (209)",
+    "originalName": "B (209).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272623983-vizhl1.jpg",
+    "fileName": "scene-1782272623983-vizhl1.jpg",
+    "size": 296042,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.015Z"
+  },
+  {
+    "id": "1782272624015-2iotf0",
+    "name": "B (210)",
+    "originalName": "B (210).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624015-2iotf0.jpg",
+    "fileName": "scene-1782272624015-2iotf0.jpg",
+    "size": 274920,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.045Z"
+  },
+  {
+    "id": "1782272624045-7bope4",
+    "name": "B (211)",
+    "originalName": "B (211).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624045-7bope4.jpg",
+    "fileName": "scene-1782272624045-7bope4.jpg",
+    "size": 226590,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.074Z"
+  },
+  {
+    "id": "1782272624074-6tiohy",
+    "name": "B (212)",
+    "originalName": "B (212).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624074-6tiohy.jpg",
+    "fileName": "scene-1782272624074-6tiohy.jpg",
+    "size": 213160,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.099Z"
+  },
+  {
+    "id": "1782272624099-f9rpp2",
+    "name": "B (213)",
+    "originalName": "B (213).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624099-f9rpp2.jpg",
+    "fileName": "scene-1782272624099-f9rpp2.jpg",
+    "size": 261961,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.133Z"
+  },
+  {
+    "id": "1782272624133-c6adv7",
+    "name": "B (214)",
+    "originalName": "B (214).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624133-c6adv7.jpg",
+    "fileName": "scene-1782272624133-c6adv7.jpg",
+    "size": 181590,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.165Z"
+  },
+  {
+    "id": "1782272624165-v026cv",
+    "name": "B (215)",
+    "originalName": "B (215).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624165-v026cv.jpg",
+    "fileName": "scene-1782272624165-v026cv.jpg",
+    "size": 198399,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.195Z"
+  },
+  {
+    "id": "1782272624195-ajbxmo",
+    "name": "B (216)",
+    "originalName": "B (216).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624195-ajbxmo.jpg",
+    "fileName": "scene-1782272624195-ajbxmo.jpg",
+    "size": 193076,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.228Z"
+  },
+  {
+    "id": "1782272624228-83073w",
+    "name": "B (217)",
+    "originalName": "B (217).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624228-83073w.jpg",
+    "fileName": "scene-1782272624228-83073w.jpg",
+    "size": 177035,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.276Z"
+  },
+  {
+    "id": "1782272624276-l7ebgj",
+    "name": "B (218)",
+    "originalName": "B (218).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624276-l7ebgj.jpg",
+    "fileName": "scene-1782272624276-l7ebgj.jpg",
+    "size": 167131,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.313Z"
+  },
+  {
+    "id": "1782272624313-zbqp7g",
+    "name": "B (220)",
+    "originalName": "B (220).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624313-zbqp7g.jpg",
+    "fileName": "scene-1782272624313-zbqp7g.jpg",
+    "size": 103539,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.340Z"
+  },
+  {
+    "id": "1782272624340-ka1lbo",
+    "name": "B (221)",
+    "originalName": "B (221).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624340-ka1lbo.jpg",
+    "fileName": "scene-1782272624340-ka1lbo.jpg",
+    "size": 145098,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.363Z"
+  },
+  {
+    "id": "1782272624363-shuimx",
+    "name": "B (222)",
+    "originalName": "B (222).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624363-shuimx.jpg",
+    "fileName": "scene-1782272624363-shuimx.jpg",
+    "size": 128944,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.392Z"
+  },
+  {
+    "id": "1782272624392-35anv9",
+    "name": "B (223)",
+    "originalName": "B (223).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624392-35anv9.jpg",
+    "fileName": "scene-1782272624392-35anv9.jpg",
+    "size": 112464,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.422Z"
+  },
+  {
+    "id": "1782272624422-r5azdl",
+    "name": "B (224)",
+    "originalName": "B (224).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624422-r5azdl.jpg",
+    "fileName": "scene-1782272624422-r5azdl.jpg",
+    "size": 325823,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.466Z"
+  },
+  {
+    "id": "1782272624466-ztk3m7",
+    "name": "B (225)",
+    "originalName": "B (225).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624466-ztk3m7.jpg",
+    "fileName": "scene-1782272624466-ztk3m7.jpg",
+    "size": 171975,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.495Z"
+  },
+  {
+    "id": "1782272624495-7tflzh",
+    "name": "B (226)",
+    "originalName": "B (226).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624495-7tflzh.jpg",
+    "fileName": "scene-1782272624495-7tflzh.jpg",
+    "size": 198518,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.523Z"
+  },
+  {
+    "id": "1782272624523-h4ra49",
+    "name": "B (227)",
+    "originalName": "B (227).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624523-h4ra49.jpg",
+    "fileName": "scene-1782272624523-h4ra49.jpg",
+    "size": 221196,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.554Z"
+  },
+  {
+    "id": "1782272624554-x2yopz",
+    "name": "B (228)",
+    "originalName": "B (228).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624554-x2yopz.jpg",
+    "fileName": "scene-1782272624554-x2yopz.jpg",
+    "size": 162979,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.616Z"
+  },
+  {
+    "id": "1782272624616-tr0k6n",
+    "name": "B (229)",
+    "originalName": "B (229).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624616-tr0k6n.jpg",
+    "fileName": "scene-1782272624616-tr0k6n.jpg",
+    "size": 202522,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.657Z"
+  },
+  {
+    "id": "1782272624657-ggebsa",
+    "name": "B (230)",
+    "originalName": "B (230).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624657-ggebsa.jpg",
+    "fileName": "scene-1782272624657-ggebsa.jpg",
+    "size": 212236,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.733Z"
+  },
+  {
+    "id": "1782272624733-6z5tuj",
+    "name": "B (236)",
+    "originalName": "B (236).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624733-6z5tuj.jpg",
+    "fileName": "scene-1782272624733-6z5tuj.jpg",
+    "size": 224854,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.780Z"
+  },
+  {
+    "id": "1782272624780-vqq0a1",
+    "name": "B (237)",
+    "originalName": "B (237).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624780-vqq0a1.jpg",
+    "fileName": "scene-1782272624780-vqq0a1.jpg",
+    "size": 225196,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.807Z"
+  },
+  {
+    "id": "1782272624807-gvhvbq",
+    "name": "B (238)",
+    "originalName": "B (238).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624807-gvhvbq.jpg",
+    "fileName": "scene-1782272624807-gvhvbq.jpg",
+    "size": 245561,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.835Z"
+  },
+  {
+    "id": "1782272624835-nvqsd1",
+    "name": "B (239)",
+    "originalName": "B (239).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624835-nvqsd1.jpg",
+    "fileName": "scene-1782272624835-nvqsd1.jpg",
+    "size": 244383,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.867Z"
+  },
+  {
+    "id": "1782272624867-6akysi",
+    "name": "B (251)",
+    "originalName": "B (251).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624867-6akysi.jpg",
+    "fileName": "scene-1782272624867-6akysi.jpg",
+    "size": 151341,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.895Z"
+  },
+  {
+    "id": "1782272624896-yngs5a",
+    "name": "B (252)",
+    "originalName": "B (252).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624896-yngs5a.jpg",
+    "fileName": "scene-1782272624896-yngs5a.jpg",
+    "size": 230144,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.926Z"
+  },
+  {
+    "id": "1782272624926-d4dn71",
+    "name": "B (253)",
+    "originalName": "B (253).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624926-d4dn71.jpg",
+    "fileName": "scene-1782272624926-d4dn71.jpg",
+    "size": 135202,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.957Z"
+  },
+  {
+    "id": "1782272624957-01xzdi",
+    "name": "B (254)",
+    "originalName": "B (254).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624957-01xzdi.jpg",
+    "fileName": "scene-1782272624957-01xzdi.jpg",
+    "size": 156809,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:44.990Z"
+  },
+  {
+    "id": "1782272624990-8s4vs5",
+    "name": "B (255)",
+    "originalName": "B (255).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272624990-8s4vs5.jpg",
+    "fileName": "scene-1782272624990-8s4vs5.jpg",
+    "size": 144824,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.014Z"
+  },
+  {
+    "id": "1782272625014-318lb7",
+    "name": "B (256)",
+    "originalName": "B (256).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625014-318lb7.jpg",
+    "fileName": "scene-1782272625014-318lb7.jpg",
+    "size": 134486,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.040Z"
+  },
+  {
+    "id": "1782272625040-yvx8dt",
+    "name": "B (257)",
+    "originalName": "B (257).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625040-yvx8dt.jpg",
+    "fileName": "scene-1782272625040-yvx8dt.jpg",
+    "size": 117376,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.072Z"
+  },
+  {
+    "id": "1782272625072-iglxrj",
+    "name": "B (258)",
+    "originalName": "B (258).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625072-iglxrj.jpg",
+    "fileName": "scene-1782272625072-iglxrj.jpg",
+    "size": 101847,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.095Z"
+  },
+  {
+    "id": "1782272625095-lodoa2",
+    "name": "B (259)",
+    "originalName": "B (259).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625095-lodoa2.jpg",
+    "fileName": "scene-1782272625095-lodoa2.jpg",
+    "size": 128589,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.121Z"
+  },
+  {
+    "id": "1782272625121-6w9d4c",
+    "name": "B (260)",
+    "originalName": "B (260).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625121-6w9d4c.jpg",
+    "fileName": "scene-1782272625121-6w9d4c.jpg",
+    "size": 119877,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.157Z"
+  },
+  {
+    "id": "1782272625157-1ef9mt",
+    "name": "B (261)",
+    "originalName": "B (261).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625157-1ef9mt.jpg",
+    "fileName": "scene-1782272625157-1ef9mt.jpg",
+    "size": 138323,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.196Z"
+  },
+  {
+    "id": "1782272625196-kmhp1y",
+    "name": "B (262)",
+    "originalName": "B (262).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625196-kmhp1y.jpg",
+    "fileName": "scene-1782272625196-kmhp1y.jpg",
+    "size": 125298,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.218Z"
+  },
+  {
+    "id": "1782272625218-guft18",
+    "name": "B (263)",
+    "originalName": "B (263).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625218-guft18.jpg",
+    "fileName": "scene-1782272625218-guft18.jpg",
+    "size": 142430,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.254Z"
+  },
+  {
+    "id": "1782272625254-cfrfnj",
+    "name": "B (264)",
+    "originalName": "B (264).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625254-cfrfnj.jpg",
+    "fileName": "scene-1782272625254-cfrfnj.jpg",
+    "size": 109308,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.281Z"
+  },
+  {
+    "id": "1782272625281-03my5j",
+    "name": "B (265)",
+    "originalName": "B (265).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625281-03my5j.jpg",
+    "fileName": "scene-1782272625281-03my5j.jpg",
+    "size": 263928,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.314Z"
+  },
+  {
+    "id": "1782272625314-2hvt1i",
+    "name": "B (266)",
+    "originalName": "B (266).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625314-2hvt1i.jpg",
+    "fileName": "scene-1782272625314-2hvt1i.jpg",
+    "size": 91621,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.332Z"
+  },
+  {
+    "id": "1782272625332-ovfk7d",
+    "name": "B (267)",
+    "originalName": "B (267).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625332-ovfk7d.jpg",
+    "fileName": "scene-1782272625332-ovfk7d.jpg",
+    "size": 148485,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.361Z"
+  },
+  {
+    "id": "1782272625361-rxxyhv",
+    "name": "B (268)",
+    "originalName": "B (268).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625361-rxxyhv.jpg",
+    "fileName": "scene-1782272625361-rxxyhv.jpg",
+    "size": 202433,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.389Z"
+  },
+  {
+    "id": "1782272625389-jno3f2",
+    "name": "B (269)",
+    "originalName": "B (269).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625389-jno3f2.jpg",
+    "fileName": "scene-1782272625389-jno3f2.jpg",
+    "size": 77333,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.411Z"
+  },
+  {
+    "id": "1782272625411-fdhyaf",
+    "name": "B (279)",
+    "originalName": "B (279).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625411-fdhyaf.jpg",
+    "fileName": "scene-1782272625411-fdhyaf.jpg",
+    "size": 95874,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.436Z"
+  },
+  {
+    "id": "1782272625436-c7h8jb",
+    "name": "B (280)",
+    "originalName": "B (280).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625436-c7h8jb.jpg",
+    "fileName": "scene-1782272625436-c7h8jb.jpg",
+    "size": 60304,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.473Z"
+  },
+  {
+    "id": "1782272625473-5kcpvt",
+    "name": "B (281)",
+    "originalName": "B (281).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625473-5kcpvt.jpg",
+    "fileName": "scene-1782272625473-5kcpvt.jpg",
+    "size": 75933,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.498Z"
+  },
+  {
+    "id": "1782272625498-xbnt3o",
+    "name": "B (282)",
+    "originalName": "B (282).jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272625498-xbnt3o.jpg",
+    "fileName": "scene-1782272625498-xbnt3o.jpg",
+    "size": 67068,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:45.523Z"
+  },
+  {
+    "id": "1782272609028-o73gbi",
+    "name": "0015",
+    "originalName": "0015.jpg",
+    "imageUrl": "/studio-assets/scene-assets/scene-1782272609028-o73gbi.jpg",
+    "fileName": "scene-1782272609028-o73gbi.jpg",
+    "size": 148533,
+    "type": "image/jpeg",
+    "createdAt": "2026-06-24T03:43:29.051Z"
+  }
+]

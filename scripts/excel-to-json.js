@@ -2,46 +2,47 @@ const XLSX = require("xlsx");
 const fs = require("fs");
 const path = require("path");
 
-const excelPath = path.join(__dirname, "../knowledge/photography.xlsx");
-const outputPath = path.join(__dirname, "../public/knowledge/photographyKnowledge.json");
+const excelPath = path.join(
+  process.cwd(),
+  "knowledge",
+  "AI-SHOOT_V5_七大架构可运行知识库.xlsx"
+);
 
-function ensureDir(filePath) {
-  const dir = path.dirname(filePath);
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
+const outputDir = path.join(process.cwd(), "public", "knowledge");
+
+if (!fs.existsSync(outputDir)) {
+  fs.mkdirSync(outputDir, { recursive: true });
 }
 
-function sheetToJson(workbook, sheetName) {
+const workbook = XLSX.readFile(excelPath);
+
+const sheetMap = {
+  "01_产品认知引擎": "product-library.json",
+  "02_场景策略引擎": "scene-library.json",
+  "03_光线系统": "light-library.json",
+  "04_构图系统": "composition-library.json",
+  "05_品牌情绪系统": "mood-library.json",
+  "06_Prompt工厂": "prompt-library.json",
+  "07_自我进化系统": "feedback-library.json",
+};
+
+Object.entries(sheetMap).forEach(([sheetName, fileName]) => {
   const sheet = workbook.Sheets[sheetName];
-  if (!sheet) return [];
-  return XLSX.utils.sheet_to_json(sheet, { defval: "" });
-}
 
-function main() {
-  if (!fs.existsSync(excelPath)) {
-    console.error("找不到 Excel 文件：", excelPath);
-    console.error("请把 Excel 放到：knowledge/photography.xlsx");
-    process.exit(1);
+  if (!sheet) {
+    console.log(`跳过：没有找到工作表 ${sheetName}`);
+    return;
   }
 
-  const workbook = XLSX.readFile(excelPath);
-  const sheetNames = workbook.SheetNames;
-
-  const result = {
-    updatedAt: new Date().toISOString(),
-    sheets: {},
-  };
-
-  sheetNames.forEach((sheetName) => {
-    result.sheets[sheetName] = sheetToJson(workbook, sheetName);
+  const data = XLSX.utils.sheet_to_json(sheet, {
+    defval: "",
   });
 
-  ensureDir(outputPath);
+  const outputPath = path.join(outputDir, fileName);
 
-  fs.writeFileSync(outputPath, JSON.stringify(result, null, 2), "utf-8");
+  fs.writeFileSync(outputPath, JSON.stringify(data, null, 2), "utf-8");
 
-  console.log("转换成功：", outputPath);
-}
+  console.log(`已生成：${fileName}，共 ${data.length} 条`);
+});
 
-main();
+console.log("AI-SHOOT V5 知识库 JSON 生成完成");

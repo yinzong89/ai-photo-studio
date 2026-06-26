@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "tea-ware",
+    "name": "茶器",
+    "sourceFile": "tea-ware.xlsx",
+    "updatedAt": "2026-06-23T03:08:58.802Z",
+    "output": "/knowledge/domains/tea-ware.json",
+    "sampleCount": 54,
+    "sceneCount": 50,
+    "lightingCount": 44,
+    "compositionCount": 41
+  }
+]

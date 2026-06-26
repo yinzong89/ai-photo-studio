@@ -6,12 +6,17 @@
     "dev": "next dev --webpack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "import:domains": "node scripts/import-domain-workbooks.js",
+    "factory:ingest": "node scripts/visual-knowledge-factory.js",
+    "factory:rebuild": "node scripts/visual-knowledge-factory.js --rebuild"
   },
   "dependencies": {
     "next": "16.2.9",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "replicate": "^1.4.0",
+    "sharp": "^0.35.2",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {

@@ -1,4 +1,32 @@
-import { findByKeywords } from "./knowledgeEngine";
+type Row = Record<string, any>;
+
+function rowText(row: Row) {
+  return Object.values(row).filter(Boolean).join(" ");
+}
+
+function pickRows(rows: Row[] = [], keywords: string[], limit = 5) {
+  return rows
+    .map((row) => {
+      const text = rowText(row);
+      const score = keywords.reduce((sum, key) => {
+        return text.includes(key) ? sum + 1 : sum;
+      }, 0);
+
+      return { row, score };
+    })
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((item) => item.row);
+}
+
+function rowsToText(rows: Row[], fallback: string) {
+  if (!rows || rows.length === 0) return fallback;
+
+  return rows
+    .map((row) => Object.values(row).filter(Boolean).join("，"))
+    .join("\n");
+}
 
 export function buildPrompt(
   knowledge: any,
@@ -6,52 +34,128 @@ export function buildPrompt(
   style: string,
   scene: string
 ) {
-  const matched = findByKeywords(knowledge, [
+  const keywords = [
     category,
     style,
     scene,
+    "商业摄影",
+    "场景",
     "光线",
     "构图",
-    "场景",
-    "材质",
     "情绪",
-    "爆款",
-    "Prompt",
-  ]);
+    "道具",
+    "材质",
+    "高级",
+    "自然光",
+  ];
+
+  const productRows = pickRows(knowledge.product || [], keywords, 5);
+  const sceneRows = pickRows(knowledge.scene || [], keywords, 8);
+  const lightRows = pickRows(knowledge.light || [], keywords, 6);
+  const compositionRows = pickRows(knowledge.composition || [], keywords, 6);
+  const moodRows = pickRows(knowledge.mood || [], keywords, 6);
+  const promptRows = pickRows(knowledge.prompt || [], keywords, 6);
+
+  const productText = rowsToText(
+    productRows,
+    `产品属于${category}类，需保持产品真实外观、结构、材质、比例与品牌识别。`
+  );
+
+  const sceneText = rowsToText(
+    sceneRows,
+    `构建一个符合${scene}的真实商业摄影环境，加入桌面、背景、空间层次和生活化道具。`
+  );
+
+  const lightText = rowsToText(
+    lightRows,
+    "使用自然窗边侧光、柔和阴影、真实反射和高质感光影层次。"
+  );
+
+  const compositionText = rowsToText(
+    compositionRows,
+    "采用商业摄影构图，主体清晰，产品占据视觉中心，保留适当留白。"
+  );
+
+  const moodText = rowsToText(
+    moodRows,
+    `整体氛围符合${style}，高级、安静、克制、真实、有品牌感。`
+  );
+
+  const promptText = rowsToText(
+    promptRows,
+    "生成适合 Flux / Kontext 的产品商业摄影场景 Prompt。"
+  );
 
   return `
-【AI-SHOOT 商业摄影 Prompt】
+【AI-SHOOT V5 商业摄影场景 Prompt】
 
-产品类别：
+你将基于上传的产品白底图，重新生成一个完整的商业摄影场景。
+重点不是保留白底，而是让产品进入一个真实、高级、可用于电商与小红书的摄影环境。
+
+【产品认知】
+${productText}
+
+【场景策略】
+${sceneText}
+
+【光线策略】
+${lightText}
+
+【构图策略】
+${compositionText}
+
+【品牌情绪】
+${moodText}
+
+【Prompt工厂参考】
+${promptText}
+
+【最终图像生成指令】
+
+The uploaded image contains the product only.
+
+Keep the product appearance unchanged:
+shape, color, material, logo, label, texture, structure and proportions must remain faithful to the original product.
+
+Remove the original white background completely.
+
+Generate a brand new premium commercial photography scene for this product.
+
+Product category:
 ${category}
 
-视觉风格：
+Visual style:
 ${style}
 
-拍摄场景：
+Target scene:
 ${scene}
 
-知识库匹配参考：
-${matched.join("\n\n") || "暂无精准匹配，使用通用商业摄影逻辑。"}
+Scene design:
+Create a real photographic environment based on the scene strategy above.
+Add suitable background, tabletop surface, props, atmosphere and spatial depth.
+Do not leave the product on a plain white background.
 
-请生成以下内容：
+Lighting design:
+Use the lighting strategy above.
+Create realistic natural light, soft shadows, contact shadow, reflections and material highlights.
 
-1. 中文摄影方案：
-描述主体、场景、道具、光线、构图、氛围。
+Composition design:
+Use the composition strategy above.
+Make the product the clear hero subject.
+Use professional product photography framing.
+Avoid cluttered props.
 
-2. 英文 AI Prompt：
-适合 Flux / Midjourney / SDXL，强调真实产品、商业摄影、高级质感、自然光。
+Brand mood:
+Use the brand mood above.
+The final image should feel premium, realistic, refined and commercially usable.
 
-3. Negative Prompt：
-避免产品变形、塑料感、廉价电商风、手部畸形、文字乱码、过度饱和、杂乱背景。
+Negative instructions:
+white background, plain background, floating product, distorted product, changed product shape, changed label, fake material, plastic texture, low resolution, blurry product, messy composition, cheap e-commerce style, over-saturated colors.
 
-4. 光线建议：
-说明主光方向、光质、阴影层次。
-
-5. 构图建议：
-说明主体位置、留白、景深、视觉动线。
-
-6. 商业用途：
-适合电商主图、小红书封面、品牌海报、详情页场景图。
-`;
+Output:
+High-resolution commercial product photography.
+Premium brand advertisement.
+Realistic scene.
+Natural atmosphere.
+`.trim();
 }

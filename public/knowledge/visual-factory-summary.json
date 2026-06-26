@@ -1,0 +1,441 @@
+{
+  "version": "visual-factory-summary-v1",
+  "totalItems": 182,
+  "categories": [
+    {
+      "category": "咖啡杯",
+      "sampleCount": 127,
+      "updatedAt": "2026-06-23T04:37:54.685Z",
+      "lighting": [
+        {
+          "value": "温润柔光",
+          "count": 56
+        },
+        {
+          "value": "暗调柔光",
+          "count": 54
+        },
+        {
+          "value": "自然柔光",
+          "count": 15
+        },
+        {
+          "value": "空间柔光",
+          "count": 1
+        },
+        {
+          "value": "通透柔光",
+          "count": 1
+        }
+      ],
+      "composition": [
+        {
+          "value": "竖构图",
+          "count": 120
+        },
+        {
+          "value": "方构图",
+          "count": 4
+        },
+        {
+          "value": "横构图",
+          "count": 3
+        }
+      ],
+      "tone": [
+        {
+          "value": "暖调",
+          "count": 56
+        },
+        {
+          "value": "暗调",
+          "count": 54
+        },
+        {
+          "value": "中性调",
+          "count": 16
+        },
+        {
+          "value": "明亮调",
+          "count": 1
+        }
+      ],
+      "materialHints": [
+        {
+          "value": "杯口高光",
+          "count": 127
+        },
+        {
+          "value": "把手结构",
+          "count": 127
+        },
+        {
+          "value": "陶瓷触感",
+          "count": 127
+        },
+        {
+          "value": "生活方式",
+          "count": 127
+        }
+      ],
+      "promptFragments": [
+        {
+          "value": "咖啡杯参考图",
+          "count": 127
+        },
+        {
+          "value": "真实材质表现",
+          "count": 127
+        },
+        {
+          "value": "自然接触阴影",
+          "count": 127
+        },
+        {
+          "value": "商业摄影质感",
+          "count": 127
+        },
+        {
+          "value": "竖构图",
+          "count": 120
+        },
+        {
+          "value": "暖调",
+          "count": 56
+        },
+        {
+          "value": "温润柔光",
+          "count": 56
+        },
+        {
+          "value": "暗调",
+          "count": 54
+        },
+        {
+          "value": "暗调柔光",
+          "count": 54
+        },
+        {
+          "value": "中性调",
+          "count": 16
+        },
+        {
+          "value": "自然柔光",
+          "count": 15
+        },
+        {
+          "value": "方构图",
+          "count": 4
+        }
+      ],
+      "examples": [
+        {
+          "id": "VK_5c96cd45",
+          "title": "咖啡杯-暖调-温润柔光-竖构图-5c96cd45",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暖调-温润柔光-竖构图-5c96cd45.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        },
+        {
+          "id": "VK_5a77adea",
+          "title": "咖啡杯-暖调-温润柔光-竖构图-5a77adea",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暖调-温润柔光-竖构图-5a77adea.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        },
+        {
+          "id": "VK_2e2b7b34",
+          "title": "咖啡杯-暖调-温润柔光-竖构图-2e2b7b34",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暖调-温润柔光-竖构图-2e2b7b34.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        },
+        {
+          "id": "VK_0c0772f5",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-0c0772f5",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-0c0772f5.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_16b1903b",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-16b1903b",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-16b1903b.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_dd1ddf80",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-dd1ddf80",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-dd1ddf80.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_7037bbae",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-7037bbae",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-7037bbae.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_6072d02b",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-6072d02b",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-6072d02b.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_e1a882ec",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-e1a882ec",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-e1a882ec.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_a03148c4",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-a03148c4",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-a03148c4.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_0951404a",
+          "title": "咖啡杯-暗调-暗调柔光-竖构图-0951404a",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暗调-暗调柔光-竖构图-0951404a.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_760bf72c",
+          "title": "咖啡杯-暖调-温润柔光-竖构图-760bf72c",
+          "imagePath": "visual-factory/processed/咖啡杯/咖啡杯-暖调-温润柔光-竖构图-760bf72c.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        }
+      ]
+    },
+    {
+      "category": "茶器",
+      "sampleCount": 55,
+      "updatedAt": "2026-06-23T04:14:23.752Z",
+      "lighting": [
+        {
+          "value": "暗调柔光",
+          "count": 31
+        },
+        {
+          "value": "温润柔光",
+          "count": 14
+        },
+        {
+          "value": "自然柔光",
+          "count": 10
+        }
+      ],
+      "composition": [
+        {
+          "value": "竖构图",
+          "count": 53
+        },
+        {
+          "value": "横构图",
+          "count": 2
+        }
+      ],
+      "tone": [
+        {
+          "value": "暗调",
+          "count": 31
+        },
+        {
+          "value": "暖调",
+          "count": 14
+        },
+        {
+          "value": "中性调",
+          "count": 10
+        }
+      ],
+      "materialHints": [
+        {
+          "value": "陶瓷肌理",
+          "count": 55
+        },
+        {
+          "value": "釉面",
+          "count": 55
+        },
+        {
+          "value": "器型比例",
+          "count": 55
+        },
+        {
+          "value": "温润灰阶",
+          "count": 55
+        }
+      ],
+      "promptFragments": [
+        {
+          "value": "茶器参考图",
+          "count": 55
+        },
+        {
+          "value": "真实材质表现",
+          "count": 55
+        },
+        {
+          "value": "自然接触阴影",
+          "count": 55
+        },
+        {
+          "value": "商业摄影质感",
+          "count": 55
+        },
+        {
+          "value": "竖构图",
+          "count": 53
+        },
+        {
+          "value": "暗调",
+          "count": 31
+        },
+        {
+          "value": "暗调柔光",
+          "count": 31
+        },
+        {
+          "value": "暖调",
+          "count": 14
+        },
+        {
+          "value": "温润柔光",
+          "count": 14
+        },
+        {
+          "value": "中性调",
+          "count": 10
+        },
+        {
+          "value": "自然柔光",
+          "count": 10
+        },
+        {
+          "value": "横构图",
+          "count": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "VK_08381832",
+          "title": "茶器-中性调-自然柔光-竖构图-08381832",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-08381832.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        },
+        {
+          "id": "VK_31d02d3c",
+          "title": "茶器-暗调-暗调柔光-竖构图-31d02d3c",
+          "imagePath": "visual-factory/processed/茶器/茶器-暗调-暗调柔光-竖构图-31d02d3c.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_ff36c70b",
+          "title": "茶器-中性调-自然柔光-竖构图-ff36c70b",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-ff36c70b.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        },
+        {
+          "id": "VK_95f4ecb8",
+          "title": "茶器-中性调-自然柔光-竖构图-95f4ecb8",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-95f4ecb8.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        },
+        {
+          "id": "VK_e0a2b8b0",
+          "title": "茶器-中性调-自然柔光-竖构图-e0a2b8b0",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-e0a2b8b0.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        },
+        {
+          "id": "VK_3aaab204",
+          "title": "茶器-暖调-温润柔光-竖构图-3aaab204",
+          "imagePath": "visual-factory/processed/茶器/茶器-暖调-温润柔光-竖构图-3aaab204.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        },
+        {
+          "id": "VK_262ca228",
+          "title": "茶器-暖调-温润柔光-竖构图-262ca228",
+          "imagePath": "visual-factory/processed/茶器/茶器-暖调-温润柔光-竖构图-262ca228.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        },
+        {
+          "id": "VK_388d6149",
+          "title": "茶器-暖调-温润柔光-竖构图-388d6149",
+          "imagePath": "visual-factory/processed/茶器/茶器-暖调-温润柔光-竖构图-388d6149.jpg",
+          "lighting": "温润柔光",
+          "composition": "竖构图",
+          "tone": "暖调"
+        },
+        {
+          "id": "VK_ed444e39",
+          "title": "茶器-暗调-暗调柔光-竖构图-ed444e39",
+          "imagePath": "visual-factory/processed/茶器/茶器-暗调-暗调柔光-竖构图-ed444e39.jpg",
+          "lighting": "暗调柔光",
+          "composition": "竖构图",
+          "tone": "暗调"
+        },
+        {
+          "id": "VK_3f8084d3",
+          "title": "茶器-中性调-自然柔光-竖构图-3f8084d3",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-3f8084d3.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        },
+        {
+          "id": "VK_5a5a81ce",
+          "title": "茶器-中性调-自然柔光-竖构图-5a5a81ce",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-5a5a81ce.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        },
+        {
+          "id": "VK_e720df74",
+          "title": "茶器-中性调-自然柔光-竖构图-e720df74",
+          "imagePath": "visual-factory/processed/茶器/茶器-中性调-自然柔光-竖构图-e720df74.jpg",
+          "lighting": "自然柔光",
+          "composition": "竖构图",
+          "tone": "中性调"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-06-23T04:56:25.387Z"
+}
